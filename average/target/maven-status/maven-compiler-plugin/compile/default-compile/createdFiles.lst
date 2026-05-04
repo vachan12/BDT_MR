@@ -1,0 +1,7 @@
+average2/AverageJob$Counters.class
+average2/AverageJob$AverageCombiner.class
+average2/AverageJob.class
+average1/AverageJob$AverageMapper.class
+average2/AverageJob$AverageMapper.class
+average1/AverageJob.class
+average2/AverageJob$AverageReducer.class

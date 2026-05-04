@@ -1,0 +1,3 @@
+wordcount/WordCountJob.class
+wordcount/WordCountJob$WordCountMapper.class
+wordcount/WordCountJob$WordCountReducer.class
